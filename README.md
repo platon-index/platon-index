@@ -32,6 +32,7 @@ OCIとAIで相棒づくり中のインフラエンジニアです。
 
 ## 資格
 - AWS：SAP / DOP / AIP / SCS / DEA / MLA / SOA / DVA / SAA / AIB / AIF / CLF
+- OCI：Architect Associate / Foundations Associate
 - LPIC-1 / CCNA / 応用情報技術者 / 基本情報技術者
 
 ## リンク
